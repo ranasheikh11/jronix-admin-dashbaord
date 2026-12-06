@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://jronix-backend.vercel.app/api',
+  baseURL: import.meta.env.VITE_API_URL || 'https://jronix-software-solutions-backend.vercel.app/api',
   headers: {
     'Content-Type': 'application/json',
   },
