@@ -40,7 +40,7 @@ export default function Reviews() {
 
     setUploading(true);
     try {
-      const res = await fetch('https://jronix-software-solutions-backend.vercel.app/api/upload', {
+      const res = await fetch('https://jronix-agency-backend.vercel.app/api/upload', {
         method: 'POST',
         body: uploadData,
       });
